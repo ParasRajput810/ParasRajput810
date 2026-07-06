@@ -10,7 +10,7 @@
 
 ### 👨‍💻 About Me
 
-- 🚀 DevOps Engineer & Full Stack Developer
+- 🚀 DevOps Engineer & AI Infra Developer
 - ☁️ Cloud: AWS, Azure, GCP
 - 🛠️ Automation, CI/CD, Kubernetes, Docker, Terraform, Jenkins, Python
 - 💡 Passionate about building scalable, resilient systems

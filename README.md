@@ -65,6 +65,7 @@
 
 ### 🏅 Certifications
 
+- Microsoft Certified: DevOps Engineer Expert (AZ-400)
 - Microsoft Certified: Azure Administrator Associate (AZ-104)
 - AWS DevOps Engineer – Professional
 - DevOps Certification – Intellipaat

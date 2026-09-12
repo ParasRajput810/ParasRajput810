@@ -252,7 +252,7 @@ CRITICAL   db-service   ×47   connection pool exhausted
 |:--|:--|:--|
 | **[LogLens AI](https://github.com/LoglensAI/LogLens-AI)** | Logs that read themselves and name the incident. | `Python` |
 | **[EAPRA](https://github.com/ParasRajput810/EAPRA)** | A reference architecture you can actually `run`. One AI gateway, CNCF parts. | `Go` |
-| **[Pramana](https://github.com/pramana-io/pramana)** | Versioning and Maintainer for your infrastruture | `Shell` |
+| **[Pramana](https://github.com/pramana-io/pramana)** | Versioning and Maintainer for your infrastruture | `Go` |
 | **[Relay](https://github.com/ParasRajput810/Relay---Code-reviews-with-clocks-ownership-and-receipts)** | Puts PR reviews on a clock. Your review debt is now visible. | `Python` |
 | **Azure Marketplace** | 3 ML solutions packaged, listed, self-updating. Shipped at work. | `Bicep` |
 

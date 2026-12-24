@@ -45,13 +45,13 @@ The pager stays quiet. *That is the entire job.*
 ### 🎯 `RUNTIME`
 
 ```yaml
-now:       MLOps @ Smarter.Codes
-before:    DevOps @ TechAura
+now:       Building LogLens AI
+before:    MLOps @ Smarter.Codes · DevOps @ TechAura
 shipping:  LogLens AI - MIT - F1 0.957
 plane:     Azure · AWS · GCP
 chain:     Terraform → Helm → Argo → AKS
 serving:   vLLM / TGI on NVIDIA pools
-base:      New Delhi, IN 🇮🇳
+base:      Magdeburg, DE 🇩🇪
 ```
 
 </td>
@@ -289,7 +289,7 @@ SEV-3   Every manual runbook step is a step that gets skipped at 3am.
 
 | WHERE | WHAT | WHEN |
 |:--|:--|:--|
-| **Smarter.Codes** | DevOps / MLOps Engineer | `Feb 2025 → now` |
+| **Smarter.Codes** | DevOps / MLOps Engineer | `Feb 2025 → Oct 2026` |
 | **TechAura Pvt Ltd** | DevOps Engineer | `Nov 2023 → Feb 2025` |
 | **GGSIPU, Delhi** | B.Tech, Mechanical & Automation | `2018 → 2022` |
 

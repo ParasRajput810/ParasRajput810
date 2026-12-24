@@ -47,7 +47,7 @@ The pager stays quiet. *That is the entire job.*
 ```yaml
 now:       Building LogLens AI
 before:    MLOps @ Smarter.Codes · DevOps @ TechAura
-shipping:  LogLens AI - MIT - F1 0.957
+shipping:  LogLens AI - F1 0.957
 plane:     Azure · AWS · GCP
 chain:     Terraform → Helm → Argo → AKS
 serving:   vLLM / TGI on NVIDIA pools
@@ -232,7 +232,7 @@ CRITICAL   db-service   ×47   connection pool exhausted
 <img src="https://img.shields.io/badge/MISSED_ALERTS-ZERO-00FF9C?style=for-the-badge&labelColor=1A0033" />
 <img src="https://img.shields.io/badge/LABELED_ALERTS-206,847-00F0FF?style=for-the-badge&labelColor=1A0033" />
 <img src="https://img.shields.io/badge/COST-%240%2FGB-FF0080?style=for-the-badge&labelColor=1A0033" />
-<img src="https://img.shields.io/badge/LICENSE-MIT-7F00FF?style=for-the-badge&labelColor=1A0033" />
+<img src="https://img.shields.io/badge/LICENSE-PolyForm_Shield-7F00FF?style=for-the-badge&labelColor=1A0033" />
 
 </div>
 
